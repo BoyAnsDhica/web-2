@@ -1,0 +1,13 @@
+.tanpa-boostrap {
+background-color: orange;
+border-radius: 3px;
+font-size: large;
+font-weight: 100px;
+height: 300px;
+width: 500px;
+}
+
+.tanpa-boostrap:hover {
+    background-color: aliceblue;
+    transition-delay: 0.5;
+}
